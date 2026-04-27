@@ -24,6 +24,8 @@ class InvoiceCheckoutFlow {
     await targetPage.locator(locator.englishLangButton).click();
     await waitHalfSecond();
 
+    await this.domestic();
+    
     await targetPage.locator(locator.cardNumberInput).click();
     await waitHalfSecond();
     await targetPage.locator(locator.cardNumberInput).type(data.cardNumber);

@@ -1,0 +1,20 @@
+{
+  "invoice": {
+    "invoicePhone": "54260028",
+    "clientName": "Automation test",
+    "description": "QA test",
+    "amount": "1",
+    "quantity": "100",
+    "shippingWeight": "1.2",
+    "shippingType": "Test",
+    "shippingAddress": "321",
+    "shippingBuilding": "123",
+    "shippingUnit": "321",
+    "card": {
+      "number": "4111 1111 1111 1111",
+      "holderName": "Automation Test Card",
+      "expiry": "12/34",
+      "cvv": "123"
+    }
+  }
+}

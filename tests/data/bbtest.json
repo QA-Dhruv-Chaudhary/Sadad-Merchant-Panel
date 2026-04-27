@@ -1,0 +1,30 @@
+{
+  "bbtestFlow": [
+    {
+      "loginUrl": "https://aks-panel.sadad.qa/auth/login?returnUrl=%2Fdashboard%2Fonline-payment-default",
+      "mobileNumber": "54031127",
+      "password": "QAble@2020",
+      "otp1": "3",
+      "otp2": "2",
+      "otp3": "3",
+      "otp4": "2",
+      "otp5": "3",
+      "otp6": "2",
+      "invoicePhone": "54260028",
+      "clientName": "Automation test",
+      "description": "QA test",
+      "amount": "1",
+      "quantity": "100",
+      "shippingWeight": "1.2",
+      "shippingType": "Test",
+      "shippingAddress": "321",
+      "shippingBuilding": "123",
+      "shippingUnit": "321",
+      "cardNumber": "4111 1111 1111 1111",
+      "cardHolderName": "Automation Test Card",
+      "expiry": "12/34",
+      "cvv": "123"
+    }
+  ]
+}
+ 
